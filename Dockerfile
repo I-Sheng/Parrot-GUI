@@ -48,7 +48,8 @@ RUN if [ -n "$PARROT_TOOLS" ]; then \
         rm -rf /var/lib/apt/lists/* ; \
     fi
 
-RUN sed -i 's/^# *en_US.UTF-8/en_US.UTF-8/' /etc/locale.gen && locale-gen
+RUN sed -i 's/^# *en_US.UTF-8/en_US.UTF-8/' /etc/locale.gen && locale-gen && \
+    update-locale LANG=en_US.UTF-8
 ENV LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8
 
 # Quieter xrdp logging; start XFCE for RDP sessions
