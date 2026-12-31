@@ -48,6 +48,8 @@ Go to http://localhost:6080/vnc.html and log in with the **VNC password**.
 
 Or use an RDP client (Remote Desktop / mstsc, Remmina) on `localhost:3389` with user `xuser` and the **xuser password**.
 
+To open the desktop from another machine, see [Connect from another machine](REMOTE.md).
+
 ## 5. Connect the VPN
 
 Put your `.ovpn` file in the `work/` folder, then open a terminal in the desktop and run:
